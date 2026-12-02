@@ -15,6 +15,15 @@ intro: Awards, publications, talks, outreach, and other fun.
 
 items:
 
+- date: Dec. 2026
+  image: pic/news/media_coverage_2026.jpg
+  text: >-
+    Our work on adaptive reservoir computing and its applications to drones has been featured
+    in *The Primary News* and the *Albuquerque Journal*!
+  links:
+    - {label: The Primary News, url: "https://theprimary.com/ai-tech/2026-11-30/lora-rc-reservoir-stability"}
+    - {label: Albuquerque Journal, url: "https://www.abqjournal.com/business/bridging-the-gap-new-mexico-scientists-seek-funds-to-bring-inventions-from-lab-to-market/3169769"}
+
 - date: Sep. 2026
   image: pic/news/mecc2026.jpg
   text: >-
